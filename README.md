@@ -1,5 +1,4 @@
 # Test
 
-This is my first(maybe second?) GitHub repository.
-
+Branch 1 here, hi!
 Created with IntelliJ.
