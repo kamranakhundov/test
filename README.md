@@ -1,4 +1,4 @@
 # Test
 
-Branch 1 here, hi!
+Branch 2 here, hi!
 Created with IntelliJ.
